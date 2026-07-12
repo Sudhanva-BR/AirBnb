@@ -1,0 +1,49 @@
+.host-info {
+  padding: 24px 0;
+}
+
+.host-info-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.host-avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.host-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.superhost-badge-icon {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  background: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.host-details {
+  flex: 1;
+}
+
+.host-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.host-meta {
+  font-size: 14px;
+  color: var(--airbnb-gray);
+}

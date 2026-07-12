@@ -1,0 +1,59 @@
+.things-section {
+  padding: 48px 0;
+  border-top: 1px solid var(--airbnb-light-gray);
+  border-bottom: 1px solid var(--airbnb-light-gray);
+}
+
+.things-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.things-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.things-icon {
+  margin-bottom: 16px;
+  color: var(--airbnb-dark);
+}
+
+.things-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--airbnb-dark);
+}
+
+.things-list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.things-item {
+  font-size: 16px;
+  color: var(--airbnb-dark);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.things-more-btn {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--airbnb-dark);
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+  font-family: var(--font-family);
+  align-self: flex-start;
+}
+
+.things-more-btn:hover {
+  color: var(--airbnb-dark);
+}

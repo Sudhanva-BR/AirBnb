@@ -1,0 +1,268 @@
+.reservation-card {
+  position: sticky;
+  top: 100px;
+}
+
+.reservation-card-inner {
+  border: 1px solid var(--airbnb-light-gray);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Price Display */
+.reservation-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.price-display {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.price-original {
+  font-size: 16px;
+  color: var(--airbnb-gray);
+  text-decoration: line-through;
+}
+
+.price-current {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.price-per-night {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.reservation-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.reservation-dot {
+  color: var(--airbnb-dark);
+}
+
+.reservation-reviews {
+  color: var(--airbnb-dark);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Form */
+.reservation-form {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.reservation-dates {
+  display: flex;
+  border: 1px solid var(--airbnb-gray);
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+}
+
+.date-field {
+  flex: 1;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.date-field:first-child {
+  border-right: 1px solid var(--airbnb-gray);
+}
+
+.date-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+  color: var(--airbnb-dark);
+}
+
+.date-input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: var(--airbnb-gray);
+  font-family: var(--font-family);
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.guest-field {
+  padding: 10px 12px;
+  border: 1px solid var(--airbnb-gray);
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.guest-value {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+/* Guest Dropdown */
+.guest-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid var(--airbnb-light-gray);
+  border-radius: 12px;
+  padding: 16px 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  z-index: 10;
+  margin-top: 4px;
+}
+
+.guest-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.guest-type-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.guest-type-desc {
+  font-size: 14px;
+  color: var(--airbnb-gray);
+}
+
+.guest-counter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.counter-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--airbnb-gray);
+  background: white;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s, opacity 0.2s;
+  color: var(--airbnb-gray);
+}
+
+.counter-btn:hover:not(:disabled) {
+  border-color: var(--airbnb-dark);
+  color: var(--airbnb-dark);
+}
+
+.counter-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.counter-value {
+  font-size: 16px;
+  min-width: 20px;
+  text-align: center;
+}
+
+.guest-close-btn {
+  display: block;
+  margin-left: auto;
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  font-family: var(--font-family);
+}
+
+/* Reserve Button */
+.reserve-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, #E61E4D, #E31C5F, #D70466);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.reserve-btn:hover {
+  background: linear-gradient(to right, #d01e46, #cc1a56, #c2035c);
+}
+
+.reserve-btn:active {
+  transform: scale(0.98);
+}
+
+.reserve-note {
+  text-align: center;
+  font-size: 14px;
+  color: var(--airbnb-gray);
+  margin-top: 8px;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--airbnb-light-gray);
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.price-row-label {
+  text-decoration: underline;
+  color: var(--airbnb-dark);
+}
+
+.discount-row .price-row-label {
+  color: var(--airbnb-green);
+}
+
+.discount-value {
+  color: var(--airbnb-green);
+}
+
+.price-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--airbnb-light-gray);
+  margin-top: 4px;
+  font-size: 16px;
+  font-weight: 600;
+}

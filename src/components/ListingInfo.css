@@ -1,0 +1,58 @@
+.listing-info {
+  padding: 24px 0;
+}
+
+.listing-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.listing-type {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--airbnb-dark);
+}
+
+.listing-specs {
+  font-size: 16px;
+  color: var(--airbnb-dark);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.spec-dot {
+  margin: 0 2px;
+}
+
+.listing-rating-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rating-dot {
+  color: var(--airbnb-dark);
+}
+
+.review-count {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--airbnb-dark);
+  text-decoration: underline;
+}

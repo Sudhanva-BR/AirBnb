@@ -1,0 +1,149 @@
+.photo-tour-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: white;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.photo-tour-header {
+  height: 80px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.photo-tour-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: var(--airbnb-dark);
+}
+
+.photo-tour-close:hover {
+  background-color: var(--airbnb-bg);
+}
+
+/* Nav */
+.photo-tour-nav {
+  display: flex;
+  gap: 16px;
+  padding: 0 24px 24px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--airbnb-light-gray);
+  flex-shrink: 0;
+  scrollbar-width: none; /* Firefox */
+}
+
+.photo-tour-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-tour-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+  min-width: 120px;
+}
+
+.photo-tour-nav-item:hover {
+  opacity: 1;
+}
+
+.photo-tour-nav-thumb {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.photo-tour-nav-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--airbnb-dark);
+}
+
+/* Content Scroll */
+.photo-tour-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px 24px;
+}
+
+.photo-tour-content-inner {
+  max-width: 732px;
+  margin: 0 auto;
+}
+
+.photo-tour-section {
+  margin-bottom: 48px;
+}
+
+.photo-tour-section-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.photo-tour-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.photo-tour-item {
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  aspect-ratio: 3/2;
+}
+
+.photo-tour-item.large {
+  grid-column: 1 / -1;
+  aspect-ratio: 16/9;
+}
+
+.photo-tour-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0);
+  transition: background 0.2s;
+}
+
+.photo-tour-item:hover::after {
+  background: rgba(0,0,0,0.1);
+}
+
+.photo-tour-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

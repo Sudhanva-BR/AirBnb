@@ -1,0 +1,136 @@
+.more-stays-section {
+  padding: 48px 0;
+}
+
+.more-stays-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.more-stays-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--airbnb-dark);
+}
+
+.more-stays-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.more-stays-page {
+  font-size: 14px;
+  color: var(--airbnb-dark);
+}
+
+.nav-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--airbnb-light-gray);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--airbnb-dark);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.more-stays-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+.stay-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.stay-image-container {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stay-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 2;
+}
+
+.favorite-btn:hover svg {
+  transform: scale(1.05);
+}
+
+.stay-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stay-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  order: 3; /* Matches design order visually when rating is at end, wait, actually in Airbnb grid rating is part of the title line. Let's adjust structure */
+}
+
+/* Let's reorder visually */
+.stay-info {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 
+    "title rating"
+    "price price";
+  row-gap: 4px;
+}
+
+.stay-title {
+  grid-area: title;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--airbnb-dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stay-rating {
+  grid-area: rating;
+}
+
+.stay-price {
+  grid-area: price;
+  font-size: 15px;
+  color: var(--airbnb-dark);
+}
+
+.price-bold {
+  font-weight: 600;
+}

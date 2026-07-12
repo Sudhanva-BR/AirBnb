@@ -1,0 +1,132 @@
+.sticky-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-bottom: 1px solid var(--airbnb-light-gray);
+  z-index: 900;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+.sticky-nav-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sticky-nav-tabs {
+  display: flex;
+  height: 100%;
+}
+
+.sticky-nav-tab {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  height: 100%;
+  color: var(--airbnb-dark);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+}
+
+.sticky-nav-tab:first-child {
+  padding-left: 0;
+}
+
+.sticky-nav-tab:hover {
+  color: var(--airbnb-gray);
+}
+
+.sticky-nav-tab.active {
+  color: var(--airbnb-dark);
+}
+
+.sticky-nav-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px; /* Overlap border */
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--airbnb-dark);
+  margin-left: 16px; /* Offset padding */
+  margin-right: 16px;
+}
+
+.sticky-nav-tab:first-child.active::after {
+  margin-left: 0;
+}
+
+.sticky-nav-booking {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.sticky-nav-price-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.sticky-nav-price {
+  font-size: 14px;
+}
+
+.price-val {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.price-label {
+  color: var(--airbnb-dark);
+}
+
+.sticky-nav-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rating-dot {
+  font-size: 12px;
+}
+
+.rating-reviews {
+  text-decoration: underline;
+  color: var(--airbnb-gray);
+  font-weight: 400;
+}
+
+.sticky-nav-reserve {
+  background-color: #E51D53;
+  background-image: linear-gradient(to right, #E61E4D 0%, #E31C5F 50%, #D70466 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: opacity 0.2s;
+}
+
+.sticky-nav-reserve:hover {
+  opacity: 0.9;
+}
